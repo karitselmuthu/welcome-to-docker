@@ -1,5 +1,9 @@
 # Welcome to Docker
 
+[![merge-main-into-small-image.yml](https://github.com/karitselmuthu/welcome-to-docker/actions/workflows/merge-main-into-small-image.yml/badge.svg)](https://github.com/karitselmuthu/welcome-to-docker/actions/workflows/merge-main-into-small-image.yml)
+
+
+
 This is a repo for new users getting started with Docker.
 
 You can try it out using the following command.

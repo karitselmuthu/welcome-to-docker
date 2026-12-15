@@ -1,4 +1,5 @@
 # Welcome to Docker
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/welcome-to-docker?style=flat-square)](https://github.com/karitselmuthu/welcome-to-docker/languages)
 
 [![merge-main-into-small-image.yml](https://github.com/karitselmuthu/welcome-to-docker/actions/workflows/merge-main-into-small-image.yml/badge.svg)](https://github.com/karitselmuthu/welcome-to-docker/actions/workflows/merge-main-into-small-image.yml)
 
